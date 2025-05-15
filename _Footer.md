@@ -1,0 +1,1 @@
+[Copyright under the GNU General Public License](https://github.com/benevolent0377/wf-manager/blob/main/LICENSE)
